@@ -1,0 +1,20 @@
+export const earthChapterScenes=[
+{id:'solar-system',section:'第一节 · 地球在太阳系中的位置',title:'太阳系与地球的位置',summary:'地球是距太阳第三近的类地行星。轨道、距离和物质组成共同决定了它独特的环境。',mode:'solar-system',facts:['类地行星：体积小、密度大、固体表层','地球位于金星与火星之间'],metric:'1 AU · 日地平均距离'},
+{id:'moon',section:'第一节 · 地球在太阳系中的位置',title:'月球：地球的伴生体',summary:'月海、月陆和环形山保存着早期太阳系的撞击记录，也为地月起源提供线索。',mode:'moon',facts:['月球没有稠密大气和全球磁场','月球岩石年龄记录早期地球'],metric:'384,400 km · 地月距离'},
+{id:'meteorite',section:'第一节 · 地球在太阳系中的位置',title:'陨石：太阳系的样本',summary:'石陨石、铁陨石和石铁陨石像一组来自太空的材料样本，帮助我们推测地球深部组成。',mode:'meteorite',facts:['球粒陨石年龄约45亿年','铁镍合金提示地核的可能组成'],metric:'4.5 Ga · 太阳系早期物质'},
+{id:'shape',section:'第二节 · 地球的物理性质',title:'地球的形状和大小',summary:'自转让赤道隆起、两极压扁，地球更接近旋转椭球体，精确描述则是倒梨形。',mode:'shape',facts:['赤道半径大于极半径','地球不是完美球体'],metric:'6,371 km · 平均半径'},
+{id:'gravity-density',section:'第二节 · 地球的物理性质',title:'重力、密度和压力',summary:'从地表向地心，密度和压力持续增加；重力则在接近地心时逐渐减小。',mode:'gravity-density',facts:['平均密度约5.517 g/cm³','地心压力约370万个大气压'],metric:'5.517 g/cm³ · 平均密度'},
+{id:'seismic-profile',section:'第二节 · 地球的物理性质',title:'地震波速变化',summary:'P波可以穿过液体，S波不能。波速的突变把莫霍面、古登堡面和内核边界标记出来。',mode:'seismic-profile',facts:['约2900 km处S波速度降为零','约5100 km处进入固态内核'],metric:'P / S · 读取地球内部'},
+{id:'magnetic-electric',section:'第二节 · 地球的物理性质',title:'地球的磁性和电性',summary:'地磁场与导电流体运动有关，电导率异常则帮助我们寻找含水层、熔融体和矿体。',mode:'magnetic-electric',facts:['地磁轴与自转轴并不重合','古地磁记录板块运动'],metric:'磁场 · 电导率 · 地球物理场'},
+{id:'temperature',section:'第二节 · 地球的物理性质',title:'地球内部的温度',summary:'外热层受太阳影响，常温层相对稳定，内热层的温度随深度升高。',mode:'temperature',facts:['平均地温梯度约2.5℃/100 m','热量通过传导与对流传递'],metric:'2.5 ℃ / 100 m · 平均地温梯度'},
+{id:'atmosphere',section:'第三节 · 地球的外部圈层特征',title:'大气圈：一层会呼吸的护盾',summary:'对流层孕育天气，平流层储存臭氧，热成层中的电离层则影响无线电波传播。',mode:'atmosphere',facts:['对流层约9—17 km','臭氧层位于平流层'],metric:'5 层 · 温度与密度分层'},
+{id:'water-cycle',section:'第三节 · 地球的外部圈层特征',title:'水圈：一场全球循环',summary:'蒸发、凝结、降水、径流和下渗把海洋、陆地和地下水连接成一个循环系统。',mode:'water-cycle',facts:['天然水本质上是水溶液','水循环塑造地表形态'],metric:'3,200 年 · 大洋海水更新'},
+{id:'biosphere',section:'第三节 · 地球的外部圈层特征',title:'生物圈：生产者、消费者与分解者',summary:'生物与环境共同组成生态系统，能量流动和物质循环维持着地表生命网络。',mode:'biosphere',facts:['生产者固定能量','分解者返回物质'],metric:'生态系统 · 能量与物质'},
+{id:'earth-layers',section:'第四节 · 地球的内部圈层',title:'从地壳到内核',summary:'地震波、密度和高温高压实验共同揭示出地壳、地幔、外核和内核的分层结构。',mode:'earth-layers',facts:['地幔约占地球体积83.4%','地核主要由铁镍合金组成'],metric:'7 层 · A—G 内部圈层'},
+{id:'crust',section:'第四节 · 地球的内部圈层',title:'地壳：最薄的外壳',summary:'大陆地壳厚而轻，大洋地壳薄而密；莫霍面标志着地壳与地幔的边界。',mode:'crust',facts:['大陆地壳平均约35 km','大洋地壳平均约6 km'],metric:'Moho · 地壳—地幔边界'},
+{id:'mantle',section:'第四节 · 地球的内部圈层',title:'地幔：缓慢流动的深部',summary:'地幔体积巨大，软流层的部分熔融和缓慢对流为板块运动提供深部背景。',mode:'mantle',facts:['岩石圈漂浮在软流圈之上','高温高压改变矿物结构'],metric:'2,800 km · 地幔厚度'},
+{id:'core',section:'第四节 · 地球的内部圈层',title:'地核：液态外核与固态内核',summary:'S波无法通过外核，P波在内核重新加速，这两条证据揭示了地核的物态差异。',mode:'core',facts:['外核为液态','内核为固态并可能产生地磁场'],metric:'2,900—6,387 km · 地核'},
+{id:'landforms',section:'第五节 · 地球表面的形态特征',title:'陆地地形：山地到盆地',summary:'山地、丘陵、平原、高原、盆地和洼地组成陆地表面的基本地形单元。',mode:'landforms',facts:['内动力抬升地表','外动力削高填低'],metric:'海陆高差 · 约20 km'},
+{id:'ocean-floor',section:'第五节 · 地球表面的形态特征',title:'海底地形：大陆边缘与大洋盆地',summary:'海底并不平坦。大陆架、大陆坡、深海平原和海山共同构成海洋地形。',mode:'ocean-floor',facts:['大陆架通常浅于200 m','深海盆地水深约4,000—5,000 m'],metric:'大陆边缘 · 大洋盆地'},
+{id:'mid-ocean-ridge',section:'第五节 · 地球表面的形态特征',title:'洋脊：正在生成的新洋壳',summary:'中央裂谷下方地幔物质上涌，冷却后形成新的洋壳，海底因此不断扩张。',mode:'mid-ocean-ridge',facts:['洋脊延伸数万公里','中央裂谷伴随火山和地震'],metric:'海底扩张 · 新洋壳生成'}
+];

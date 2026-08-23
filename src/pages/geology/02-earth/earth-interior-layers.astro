@@ -1,0 +1,12 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { earthChapterScenes } from '../../../data/geology/earth-chapter.js';
+import '../../../styles/geology.css';
+---
+<Layout title="第二章 地球 · 普通地质学"><main class="earth-scroll-page" id="earthScrollPage" data-scene-count={earthChapterScenes.length}>
+<header class="earth-scroll-nav"><a href="/">← 知界 <small>返回章节地图</small></a><span>普通地质学 · 第二章</span><a href="/geology/02-earth/">章节目录</a></header>
+<aside class="earth-scroll-toc"><small>CHAPTER 02 · THE EARTH</small><strong id="earthScrollProgress">01 / 18</strong><div class="earth-scroll-progress"><i id="earthProgressBar"></i></div><nav>{earthChapterScenes.map((scene,i)=><a href={`#${scene.id}`} data-scene-link={i}><b>{String(i+1).padStart(2,'0')}</b><span>{scene.title}</span></a>)}</nav></aside>
+<section class="earth-scroll-hero"><div><small>第二章 · 地球</small><h1>从太阳系边缘，<br><em>一直下潜到地心。</em></h1><p>每一个标题都是一扇观察地球的窗口。向下滚动，依次看见轨道、圈层、地形和那些藏在深处的证据。</p><a class="earth-scroll-start" href="#solar-system">开始阅读 ↓</a></div><div class="earth-orbit-art"><div class="earth-orbit-sun"></div><div class="earth-orbit-line orbit-one"></div><div class="earth-orbit-line orbit-two"></div><div class="earth-orbit-earth"></div></div></section>
+<section class="earth-scroll-scenes">{earthChapterScenes.map((scene,i)=><article class="earth-scroll-scene" id={scene.id} data-index={i} data-visual={scene.mode}><div class="earth-scroll-visual"><canvas aria-label={`${scene.title}动画演示`}></canvas><div class="earth-visual-label"><small>ANIMATION / {String(i+1).padStart(2,'0')}</small><strong>{scene.metric}</strong></div></div><div class="earth-scroll-copy"><small>{scene.section}</small><h2>{scene.title}</h2><p>{scene.summary}</p><ul>{scene.facts.map(fact=><li>{fact}</li>)}</ul><span class="earth-scroll-cue">向下滚动，继续观察 ↓</span></div></article>)}</section>
+<section class="earth-scroll-conclusion"><small>CHAPTER 02 · KNOWLEDGE TRACE</small><h2>地球是一组相互连接的证据。</h2><p>从轨道上的蓝色行星，到地震波描出的内核，再到洋脊中新生的岩石，地球的形态始终是物质、能量和时间共同留下的记录。</p><a href="/geology/02-earth/">返回第二章目录 →</a></section>
+</main><script is:inline src="/scripts/geo/earth-scroll.js"></script></Layout>
