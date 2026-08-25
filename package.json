@@ -9,6 +9,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "deploy:pages": "npm run build && gh-pages -d dist -b gh-pages -r https://github.com/luanshang/Shape-of-World.git",
     "astro": "astro"
   },
   "dependencies": {
@@ -18,5 +19,8 @@
   "allowScripts": {
     "esbuild@0.25.12": true,
     "sharp@0.34.5": true
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
